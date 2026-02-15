@@ -3,8 +3,6 @@
 
 **whoaminowaday/whoaminowaday** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
-
 - 🔭 I’m currently studying at Columbia University
 - 🌱 I’m currently learning all sorts of things, but primarily in economics
 - 👯 I’m looking to collaborate on anything related to macro-economics
